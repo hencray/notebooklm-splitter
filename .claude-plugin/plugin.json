@@ -1,0 +1,10 @@
+{
+  "name": "notebooklm-splitter",
+  "description": "Split videos to fit NotebookLM's 200 MB / 60 min upload limits via ffmpeg stream-copy.",
+  "version": "0.1.0",
+  "author": { "name": "Henry Martija" },
+  "homepage": "https://github.com/hencray/notebooklm-splitter",
+  "repository": "https://github.com/hencray/notebooklm-splitter",
+  "license": "MIT",
+  "keywords": ["video", "ffmpeg", "notebooklm", "splitter"]
+}
